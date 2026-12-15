@@ -2,7 +2,7 @@
 
 A personal developer portfolio website built with React, showcasing projects, skills, and contact information.
 
-🔗 **Live Demo:** [viktoriia-code.github.io/portfolio-v2](https://viktoriia-code.github.io/portfolio-v2/)
+🔗 **Live Demo:** [vikikone.github.io/portfolio-v2](https://vikikone.github.io/portfolio-v2/)
 
 
 ## ✨ Features
@@ -34,7 +34,7 @@ A personal developer portfolio website built with React, showcasing projects, sk
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Viktoriia-code/portfolio-v2.git
+   git clone https://github.com/vikikone/portfolio-v2.git
    cd portfolio-v2
    ```
 
